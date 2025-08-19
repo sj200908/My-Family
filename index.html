@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Moonu</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap');
+
+    body {
+      background: linear-gradient(to bottom right, #fff5f7, #ffe4e1);
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      color: #444;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    .card {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+      padding: 30px;
+      text-align: center;
+      line-height: 1.6;
+      position: relative;
+      z-index: 10;
+    }
+
+    .title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3em;
+      color: #e75480;
+      margin-bottom: 10px;
+    }
+
+    .quote {
+      font-style: italic;
+      color: #888;
+      margin-bottom: 30px;
+    }
+
+    .section-title {
+      font-size: 1.5em;
+      margin: 30px 0 10px;
+      color: #e75480;
+      border-bottom: 2px solid #ffe4e1;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .message {
+      text-align: left;
+      padding: 0 10px;
+      font-size: 1.1em;
+    }
+
+    .nicknames {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 20px;
+    }
+
+    .tag {
+      background: #ffe4e1;
+      padding: 8px 15px;
+      border-radius: 20px;
+      color: #e75480;
+      font-weight: 600;
+      font-size: 0.9em;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #666;
+      text-align: center;
+    }
+
+    /* Confetti animation */
+    .confetti {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      width: 10px;
+      height: 10px;
+      background-color: #f06292;
+      border-radius: 50%;
+      animation: confetti-fall 3s linear forwards;
+      opacity: 0.9;
+      z-index: 999;
+    }
+
+    @keyframes confetti-fall {
+      0% {
+        transform: translateX(0) translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateX(calc(-50vw + 100px)) translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    /* Blinking hearts on borders */
+    .heart {
+      position: fixed;
+      font-size: 22px;
+      animation: blink 1.5s infinite;
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Hearts on borders -->
+  <div class="heart" style="top: 10px; left: 10px;">❤️</div>
+  <div class="heart" style="top: 10px; right: 20px;">💖</div>
+  <div class="heart" style="bottom: 10px; left: 30px;">💕</div>
+  <div class="heart" style="bottom: 10px; right: 15px;">💓</div>
+  <div class="heart" style="top: 50%; left: 0;">💗</div>
+  <div class="heart" style="top: 50%; right: 0;">👻</div>
+
+  <!-- Main card -->
+  <div class="card">
+    <h1 class="title">To My Precious Soul Sister, Moonu 🌙</h1>
+    <p class="quote">“Some bonds are not made by blood, but by heart. You are my heart's favorite connection.”</p>
+
+    <h2 class="section-title">How We Met</h2>
+    <div class="message">
+      <p>Do you know how special you are to me?</p>
+      <p>It all started with a simple call — just guidance for you, just a few Salesforce questions. I didn’t know then that life was introducing me to someone who would become my safe place, my sister, my laughter, my happiness.</p>
+      <p>From calls and Google Meets to that first meeting in coaching, and then the many days that followed — somehow, my world started revolving around you. You became my 'Goodie', my 'Paglu', my 'Precious'.</p>
+      <p>Now, I can proudly say — you are not just my sister from another mother, you are my <b>Goddess</b> who brightens every dark day of mine.</p>
+    </div>
+
+    <h2 class="section-title">Happy Birthday</h2>
+    <div class="message">
+      <p>Dear Moonu,</p>
+      <p>On this special day — 20 August — I want to remind you that you are the most priceless person in my life. You are the reason I smile on days I want to cry, the reason I believe in pure bonds.</p>
+      <p>I wish for your life to be as bright as your soul, as sweet as your heart, and as strong as your spirit.</p>
+      <p>Thank you for being my sister, my friend, my everything. I promise to always care for you, respect you, and stand by you — always, forever.</p>
+      <p><b>Happy Birthday, my Sweetu, my Bhutu, my Moonu, my Goddess.</b></p>
+      <p>With endless love,<br><b>Sushil</b></p>
+    </div>
+
+    <h2 class="section-title">Your Beautiful Nicknames</h2>
+    <div class="nicknames">
+      <span class="tag">Goodie</span>
+      <span class="tag">Moonu</span>
+      <span class="tag">Bhutu</span>
+      <span class="tag">Riyu Billi</span>
+      <span class="tag">Nanha Otter</span>
+      <span class="tag">Sweetu</span>
+      <span class="tag">My Bhoo</span>
+      <span class="tag">Paglu</span>
+      <span class="tag">Sheru</span>
+      <span class="tag">Precious</span>
+      <span class="tag">Gori Billi</span>
+      <span class="tag">Dhakkan</span>
+      <span class="tag">Paagal, Hindustani, Pihu, Pocco, Pasta</span>
+      <span class="tag">My Whole World</span>
+      <span class="tag">My Goddess</span>
+    </div>
+
+    <footer>
+      Made with ❤ and infinite respect for you.
+    </footer>
+  </div>
+
+  <!-- JS for confetti -->
+  <script>
+    function createConfettiPiece() {
+      const confetti = document.createElement('div');
+      confetti.classList.add('confetti');
+      confetti.style.left = Math.random() * window.innerWidth + 'px';
+      confetti.style.backgroundColor = ['#f06292', '#ba68c8', '#ffd54f', '#4fc3f7'][Math.floor(Math.random() * 4)];
+      confetti.style.animationDuration = 2 + Math.random() * 2 + 's';
+      document.body.appendChild(confetti);
+
+      setTimeout(() => confetti.remove(), 4000);
+    }
+
+    // Burst effect on load
+    window.addEventListener('DOMContentLoaded', () => {
+      for (let i = 0; i < 100; i++) {
+        setTimeout(createConfettiPiece, i * 15);
+      }
+    });
+  </script>
+</body>
+</html>
